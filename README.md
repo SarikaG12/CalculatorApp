@@ -1,4 +1,4 @@
-"# CalculatorApp" 
+
 CalculatorApp
 
 CalculatorApp is a simple GUI-based calculator built using Java Swing. It can perform basic arithmetic operations including addition, subtraction, multiplication, and division.
